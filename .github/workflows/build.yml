@@ -23,9 +23,11 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract app folder
+      -       - name: Extract app folder
         run: |
-          unzip -o app.zip -d .
+          unzip -o app-new.zip -d .
+          ls -la
+          find . -maxdepth 3 -type f
 
       - name: Build APK
         run: gradle --no-daemon assembleDebug

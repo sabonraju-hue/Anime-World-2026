@@ -23,7 +23,7 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      -       - name: Extract app folder
+            - name: Extract app folder
         run: |
           unzip -o app-new.zip -d .
           ls -la
